@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<biblioteca actualizado='true'>
+<biblioteca actualizado="true">
+    <!--dragon ball -->
     <libro id="L001" disponible="true">
-        <titulo>Dragon ball 21 </titulo>
+        <titulo>Dragon ball 21</titulo>
         <autor>
             <nombre>Akira Toriyama</nombre>
             <nacionalidad>Japones</nacionalidad>
@@ -22,185 +23,224 @@
         <valoracion>10/10</valoracion>
         <saga>Dragon ball</saga>
     </libro>
-     <libro id="L002" disponible="true">
-        <titulo>....</titulo>
+
+    <libro id="L002" disponible="true">
+        <titulo>Dragon Ball 28 - La derrota de Freezer</titulo>
         <autor>
-            <nombre>......</nombre>
-            <nacionalidad>....</nacionalidad>
+            <nombre>Akira Toriyama</nombre>
+            <nacionalidad>Japones</nacionalidad>
         </autor>
-        <anio_publicacion>....</anio_publicacion>
+        <anio_publicacion>1991</anio_publicacion>
         <generos>
-            <genero>......</genero>
-            <genero>.....</genero>
+            <genero>Shonen</genero>
+            <genero>Accion</genero>
+            <genero>Aventuras</genero>
         </generos>
-        <editorial>......</editorial>
+        <editorial>Shūeisha</editorial>
         <formatos>
-            <formato>.......</formato>
-            <formato>.......</formato>
+            <formato>Tapa blanda</formato>
+            <formato>Tapa dura</formato>
         </formatos>
-        <precio moneda="EUR">.....</precio>
-        <valoracion>....</valoracion>
-        <saga>.....</saga>
+        <precio moneda="EUR">11.99</precio>
+        <valoracion>10/10</valoracion>
+        <saga>Saga de Freezer</saga>
     </libro>
-     <libro id="L003" disponible="true">
-        <titulo>....</titulo>
+
+    <libro id="L003" disponible="true">
+        <titulo>Dragon Ball 35 - Gohan Super Saiyan 2</titulo>
         <autor>
-            <nombre>......</nombre>
-            <nacionalidad>....</nacionalidad>
+            <nombre>Akira Toriyama</nombre>
+            <nacionalidad>Japones</nacionalidad>
         </autor>
-        <anio_publicacion>....</anio_publicacion>
+        <anio_publicacion>1993</anio_publicacion>
         <generos>
-            <genero>......</genero>
-            <genero>.....</genero>
+            <genero>Shonen</genero>
+            <genero>Accion</genero>
+            <genero>Aventuras</genero>
         </generos>
-        <editorial>......</editorial>
+        <editorial>Shūeisha</editorial>
         <formatos>
-            <formato>.......</formato>
-            <formato>.......</formato>
+            <formato>Tapa blanda</formato>
+            <formato>Tapa dura</formato>
         </formatos>
-        <precio moneda="EUR">.....</precio>
-        <valoracion>....</valoracion>
-        <saga>.....</saga>
+        <precio moneda="EUR">11.99</precio>
+        <valoracion>10/10</valoracion>
+        <saga>Saga de Cell</saga>
     </libro>
-     <libro id="L004" disponible="true">
-        <titulo>....</titulo>
+
+    <libro id="L004" disponible="true">
+        <titulo>Dragon Ball 36 - La derrota de Cell</titulo>
         <autor>
-            <nombre>......</nombre>
-            <nacionalidad>....</nacionalidad>
+            <nombre>Akira Toriyama</nombre>
+            <nacionalidad>Japones</nacionalidad>
         </autor>
-        <anio_publicacion>....</anio_publicacion>
+        <anio_publicacion>1993</anio_publicacion>
         <generos>
-            <genero>......</genero>
-            <genero>.....</genero>
+            <genero>Shonen</genero>
+            <genero>Accion</genero>
+            <genero>Drama</genero>
         </generos>
-        <editorial>......</editorial>
+        <editorial>Shūeisha</editorial>
         <formatos>
-            <formato>.......</formato>
-            <formato>.......</formato>
+            <formato>Tapa blanda</formato>
+            <formato>Tapa dura</formato>
         </formatos>
-        <precio moneda="EUR">.....</precio>
-        <valoracion>....</valoracion>
-        <saga>.....</saga>
+        <precio moneda="EUR">11.99</precio>
+        <valoracion>10/10</valoracion>
+        <saga>Saga de Cell</saga>
     </libro>
-     <libro id="L005" disponible="true">
-        <titulo>....</titulo>
+
+    <libro id="L005" disponible="true">
+        <titulo>Dragon Ball 40 - Goku Super Saiyan 3</titulo>
         <autor>
-            <nombre>......</nombre>
-            <nacionalidad>....</nacionalidad>
+            <nombre>Akira Toriyama</nombre>
+            <nacionalidad>Japones</nacionalidad>
         </autor>
-        <anio_publicacion>....</anio_publicacion>
+        <anio_publicacion>1995</anio_publicacion>
         <generos>
-            <genero>......</genero>
-            <genero>.....</genero>
+            <genero>Shonen</genero>
+            <genero>Accion</genero>
+            <genero>Fantasia</genero>
         </generos>
-        <editorial>......</editorial>
+        <editorial>Shūeisha</editorial>
         <formatos>
-            <formato>.......</formato>
-            <formato>.......</formato>
+            <formato>Tapa blanda</formato>
+            <formato>Tapa dura</formato>
         </formatos>
-        <precio moneda="EUR">.....</precio>
-        <valoracion>....</valoracion>
-        <saga>.....</saga>
+        <precio moneda="EUR">11.99</precio>
+        <valoracion>10/10</valoracion>
+        <saga>Saga de Majin Buu</saga>
     </libro>
-     <libro id="L006" disponible="true">
-        <titulo>....</titulo>
+
+    <libro id="L006" disponible="true">
+        <titulo>Dragon Ball 42 - El final de Majin Buu</titulo>
         <autor>
-            <nombre>......</nombre>
-            <nacionalidad>....</nacionalidad>
+            <nombre>Akira Toriyama</nombre>
+            <nacionalidad>Japones</nacionalidad>
         </autor>
-        <anio_publicacion>....</anio_publicacion>
+        <anio_publicacion>1995</anio_publicacion>
         <generos>
-            <genero>......</genero>
-            <genero>.....</genero>
+            <genero>Shonen</genero>
+            <genero>Accion</genero>
+            <genero>Aventuras</genero>
         </generos>
-        <editorial>......</editorial>
+        <editorial>Shūeisha</editorial>
         <formatos>
-            <formato>.......</formato>
-            <formato>.......</formato>
+            <formato>Tapa blanda</formato>
+            <formato>Tapa dura</formato>
         </formatos>
-        <precio moneda="EUR">.....</precio>
-        <valoracion>....</valoracion>
-        <saga>.....</saga>
+        <precio moneda="EUR">11.99</precio>
+        <valoracion>10/10</valoracion>
+        <saga>Saga de Majin Buu</saga>
     </libro>
-     <libro id="L007" disponible="false">
-        <titulo>....</titulo>
+
+    <!-- Naruto -->
+
+    <libro id="L007" disponible="false">
+        <titulo>Naruto 21 - La persecucion de Sasuke</titulo>
         <autor>
-            <nombre>......</nombre>
-            <nacionalidad>....</nacionalidad>
+            <nombre>Masashi Kishimoto</nombre>
+            <nacionalidad>Japones</nacionalidad>
         </autor>
-        <anio_publicacion>....</anio_publicacion>
+        <anio_publicacion>2004</anio_publicacion>
         <generos>
-            <genero>......</genero>
-            <genero>.....</genero>
+            <genero>Shonen</genero>
+            <genero>Accion</genero>
+            <genero>Aventuras</genero>
         </generos>
-        <editorial>......</editorial>
+        <editorial>Shūeisha</editorial>
         <formatos>
-            <formato>.......</formato>
-            <formato>.......</formato>
+            <formato>Tapa blanda</formato>
+            <formato>Tapa dura</formato>
         </formatos>
-        <precio moneda="EUR">.....</precio>
-        <valoracion>....</valoracion>
-        <saga>.....</saga>
+        <precio moneda="EUR">8.50</precio>
+        <valoracion>10/10</valoracion>
+        <saga>Rescate de Sasuke</saga>
     </libro>
-     <libro id="L008" disponible="true">
-        <titulo>....</titulo>
+
+    <libro id="L008" disponible="true">
+        <titulo>Naruto 43 - El combate contra Itachi</titulo>
         <autor>
-            <nombre>......</nombre>
-            <nacionalidad>....</nacionalidad>
+            <nombre>Masashi Kishimoto</nombre>
+            <nacionalidad>Japones</nacionalidad>
         </autor>
-        <anio_publicacion>....</anio_publicacion>
+        <anio_publicacion>2008</anio_publicacion>
         <generos>
-            <genero>......</genero>
-            <genero>.....</genero>
+            <genero>Shonen</genero>
+            <genero>Accion</genero>
+            <genero>Drama</genero>
         </generos>
-        <editorial>......</editorial>
+        <editorial>Shūeisha</editorial>
         <formatos>
-            <formato>.......</formato>
-            <formato>.......</formato>
+            <formato>Tapa blanda</formato>
+            <formato>Tapa dura</formato>
         </formatos>
-        <precio moneda="EUR">.....</precio>
-        <valoracion>....</valoracion>
-        <saga>.....</saga>
+        <precio moneda="EUR">8.50</precio>
+        <valoracion>10/10</valoracion>
+        <saga>Saga de Itachi</saga>
     </libro>
-     <libro id="L009" disponible="false">
-        <titulo>....</titulo>
+
+    <libro id="L009" disponible="false">
+        <titulo>Naruto 46 - El Shinra Tensei</titulo>
         <autor>
-            <nombre>......</nombre>
-            <nacionalidad>....</nacionalidad>
+            <nombre>Masashi Kishimoto</nombre>
+            <nacionalidad>Japones</nacionalidad>
         </autor>
-        <anio_publicacion>....</anio_publicacion>
+        <anio_publicacion>2009</anio_publicacion>
         <generos>
-            <genero>......</genero>
-            <genero>.....</genero>
+            <genero>Shonen</genero>
+            <genero>Accion</genero>
+            <genero>Aventuras</genero>
         </generos>
-        <editorial>......</editorial>
+        <editorial>Shūeisha</editorial>
         <formatos>
-            <formato>.......</formato>
-            <formato>.......</formato>
+            <formato>Tapa blanda</formato>
+            <formato>Tapa dura</formato>
         </formatos>
-        <precio moneda="EUR">.....</precio>
-        <valoracion>....</valoracion>
-        <saga>.....</saga>
+        <precio moneda="EUR">8.50</precio>
+        <valoracion>10/10</valoracion>
+        <saga>Saga de Pain</saga>
     </libro>
-     <libro id="L010" disponible="true">
-        <titulo>....</titulo>
+
+    <libro id="L010" disponible="true">
+        <titulo>Naruto 48 - La derrota de Pain</titulo>
         <autor>
-            <nombre>......</nombre>
-            <nacionalidad>....</nacionalidad>
+            <nombre>Masashi Kishimoto</nombre>
+            <nacionalidad>Japones</nacionalidad>
         </autor>
-        <anio_publicacion>....</anio_publicacion>
+        <anio_publicacion>2009</anio_publicacion>
         <generos>
-            <genero>......</genero>
-            <genero>.....</genero>
+            <genero>Shonen</genero>
+            <genero>Accion</genero>
+            <genero>Drama</genero>
         </generos>
-        <editorial>......</editorial>
+        <editorial>Shūeisha</editorial>
         <formatos>
-            <formato>.......</formato>
-            <formato>.......</formato>
+            <formato>Tapa blanda</formato>
+            <formato>Tapa dura</formato>
         </formatos>
-        <precio moneda="EUR">.....</precio>
-        <valoracion>....</valoracion>
-        <saga>.....</saga>
+        <precio moneda="EUR">8.50</precio>
+        <valoracion>10/10</valoracion>
+        <saga>Saga de Pain</saga>
+    </libro>
+        <libro id="L011" disponible="true">
+        <titulo>Uzumaki</titulo>
+        <autor>
+            <nombre>Junji Ito</nombre>
+            <nacionalidad>Japones</nacionalidad>
+        </autor>
+        <anio_publicacion>1998</anio_publicacion>
+        <generos>
+            <genero>Terror</genero>
+            <genero>Misterio</genero>
+            <genero>Horror psicologico</genero>
+        </generos>
+        <editorial>Shōgakukan</editorial>
+        <formatos>
+            <formato>Tapa blanda</formato>
+            <formato>Tapa dura</formato>
+        </formatos>
+        <precio moneda="EUR">19.95</precio>
+        <valoracion>10/10</valoracion>
     </libro>
 </biblioteca>
-    
