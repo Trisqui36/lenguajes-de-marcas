@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+    <channel>
+       <title>Radio Macaronesia</title>
+       <link>https://radiomacaroneisa.com</link>
+       <description>Podcast sobre miesterios,naturaleza,historia y cultura de Canarias</description>
+       <language>es-Es</language>
+       <copyright>© 2026 Radio macaronesia</copyright>
+       <generator>Generado en el módulo de Lenguaje de Marcas</generator>
+       <ttl>60</ttl>
+
+        <item>
+         <title>La isla de San Borondon</title>
+         <link>San-Borondon</link>
+         <description><![CDATA[
+            <p>Hablamos sobre el misterio de la isla de San Borondon.
+            ¿Existe de verdad?
+            Treamos al experto Sergio Alvarez àra hablar sobre
+            la incognita que existe sobre la isla de San Borondon
+            <p> <strong> Se recomienda escucharlo con auriculares.</strong></p>]]>
+         </description>
+         <category>Leyendas canarias</category>
+         <guid isPermaLink="false">Episodio-macaronesia-001</guid>
+         <pubDate>Mon, 14 Dec 2026 15:03:00</pubDate>
+         <endclousure url="https://radiomacaronesia.com/audio/episodeo-001.mp3" 
+                      lenght="1238583"
+                      type="audio/mpeg">
+         </endclousure>
+            
+        </item>
+
+        <item>
+         <title>La niña de las peras</title>
+         <link>Niña-Pera</link>
+         <description>Hablamos de la leyenda de la niña de las peras del municipio de güimar</description>
+         <category>Leyendas canarias</category>
+         <guid isPermaLink="false">Episodio-macaronesia-002</guid>
+         <pubDate>Mon, 14 Dec 2026 15:06:00</pubDate>
+         <endclousure url="https://radiomacaronesia.com/audio/episodeo-002.mp3" 
+                      lenght="1238583"
+                      type="audio/mpeg">
+         </endclousure>
+            
+        </item>
+
+        <item>
+         <title>La leyenda de los Tibicenas</title>
+         <link>Guaña-Guaña</link>
+         <description>Hablamos sobre la mitología aborigen 
+            que trata sobre perros oscuros o lanudos de mirada rojiza
+         </description>
+         <category>Misterios &amp; leyendas</category>
+         <guid isPermaLink="false">Episodio-macaronesia-003</guid>
+         <pubDate>Mon, 14 Dec 2026 15:10:00</pubDate>
+         <endclousure url="https://radiomacaronesia.com/audio/episodio-003.mp3" 
+                      lenght="1238583"
+                      type="audio/mpeg">
+         </endclousure>
+            
+        </item> 
+    </channel>
+</rss>
